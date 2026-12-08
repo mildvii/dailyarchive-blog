@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     images: ["/og-image.png"],
   },
   /**
-   * blog.dailyarchive.co.kr 은 메인 도메인(dailyarchive.co.kr) 보호를 위해
+   * info.dailyarchive.co.kr 은 메인 도메인(dailyarchive.co.kr) 보호를 위해
    * 검색 색인에서 격리해 운영합니다. (config/site.ts 의 indexing 값)
    * 네이버 블로그에서 들어오는 방문자는 그대로 볼 수 있고,
    * 구글 검색 결과에는 노출되지 않습니다.

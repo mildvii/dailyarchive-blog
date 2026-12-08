@@ -1,7 +1,7 @@
-# 데일리살림 (blog.dailyarchive.co.kr)
+# 데일리살림 (info.dailyarchive.co.kr)
 
 지원금·세금·재테크·생활절약을 숫자로 정리하는 **생활금융 매거진**입니다.
-기존 `blog.dailyarchive.co.kr`의 클라우드웨이즈 워드프레스 서버를 대체하기 위해
+기존 `blog.dailyarchive.co.kr`의 클라우드웨이즈 워드프레스 서버를 정리하고 새 서브도메인(`info.dailyarchive.co.kr`)으로 이전하기 위해
 Next.js(App Router) + Tailwind CSS 로 만들었고, 모든 페이지를 빌드 시점에 정적 생성해
 Vercel에서 서버 비용 없이(무료 플랜 범위) 운영할 수 있습니다.
 
@@ -104,8 +104,8 @@ slots: {
 
 1. Vercel 대시보드 → **Add New → Project** → `mildvii/dailyarchive-blog` Import
 2. Framework Preset: **Next.js** (그대로 두면 됩니다) → Deploy
-3. 배포 후 **Settings → Domains**에서 `blog.dailyarchive.co.kr` 추가
-4. 도메인 DNS(가비아 등)에서 CNAME `blog` → `cname.vercel-dns.com`
+3. 배포 후 **Settings → Domains**에서 `info.dailyarchive.co.kr` 추가
+4. 도메인 DNS(가비아 등)에서 CNAME `info` → `cname.vercel-dns.com.` (기존 `blog` 레코드는 삭제)
 5. 기존 클라우드웨이즈 서버는 DNS 전환이 확인된 뒤 해지
 
 ## 참고

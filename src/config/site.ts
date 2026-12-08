@@ -13,7 +13,7 @@ export const site = {
   description:
     "지원금·정책, 세금·연말정산, 금융·재테크, 생활·절약. 매달 달라지는 제도와 숫자를 표와 체크리스트로 정리해, 오늘 바로 쓸 수 있는 판단 기준을 전합니다.",
   /** 운영 도메인 */
-  url: "https://blog.dailyarchive.co.kr",
+  url: "https://info.dailyarchive.co.kr",
   locale: "ko_KR",
   lang: "ko",
   contactEmail: "mildvii@gmail.com",
@@ -43,8 +43,8 @@ export const site = {
   },
   /**
    * 구글 색인 정책
-   * blog.dailyarchive.co.kr 은 기존에도 noindex 로 격리해 메인 도메인
-   * (dailyarchive.co.kr)의 색인·평가에 영향을 주지 않도록 운영해 왔습니다.
+   * info.dailyarchive.co.kr 은 noindex 로 격리해 메인 도메인
+   * (dailyarchive.co.kr)의 색인·평가에 영향을 주지 않도록 운영합니다.
    * 네이버 블로그에서 유입되는 랜딩 페이지 역할이 목적이므로 기본값은 false 입니다.
    * (검색 노출이 필요해지면 true 로 바꾸면 전체 페이지 메타가 index 로 바뀝니다.)
    */
