@@ -16,7 +16,7 @@ export const site = {
   url: "https://info.dailyarchive.co.kr",
   locale: "ko_KR",
   lang: "ko",
-  contactEmail: "mildvii@gmail.com",
+  contactEmail: "meta_note@naver.com",
   editor: {
     name: "데일리살림 편집부",
     role: "생활금융 리서치·편집",
