@@ -184,28 +184,37 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
             const merged = post.htmlParts.join("");
             const chunks = merged.split(/(?=<h2[\s>])/i).filter(Boolean);
             const primarySource = post.sources.find((s) => s.url);
-            // 첫 H2 앞에는 이미 상단 광고가 있으므로, 2번째·3번째·4번째 H2 앞에 중간 광고 삽입 (최대 3개)
-            const adBeforeIndices = new Set<number>();
-            if (chunks.length >= 3) adBeforeIndices.add(2);
-            if (chunks.length >= 4) adBeforeIndices.add(3);
-            if (chunks.length >= 6) adBeforeIndices.add(5);
-            if (adBeforeIndices.size === 0 && chunks.length >= 2) adBeforeIndices.add(1);
+            const middlePool = site.ads.slots.articleMiddlePool;
 
             return (
               <>
-                {chunks.map((chunk, index) => (
-                  <div key={index}>
-                    {adBeforeIndices.has(index) && (
-                      <div className="my-7">
-                        <AdSlot slot={site.ads.slots.articleMiddle} name={`본문 중간 ${index}`} format="rectangle" size="card" />
-                      </div>
-                    )}
-                    <div className="article-body" dangerouslySetInnerHTML={{ __html: chunk }} />
-                  </div>
-                ))}
+                {chunks.map((chunk, index) => {
+                  const showAd = index >= 1 && index <= 4;
+                  const slotId = middlePool[(index - 1) % middlePool.length] || site.ads.slots.articleMiddle;
+                  const useSlim = index % 2 === 0;
+                  return (
+                    <div key={index}>
+                      {showAd && (
+                        <div className="my-7">
+                          <AdSlot
+                            slot={slotId}
+                            name={`본문 중간 ${index}`}
+                            format={useSlim ? "horizontal" : "rectangle"}
+                            size={useSlim ? "slim" : "card"}
+                          />
+                        </div>
+                      )}
+                      <div className="article-body" dangerouslySetInnerHTML={{ __html: chunk }} />
+                    </div>
+                  );
+                })}
+
+                <div className="mt-7">
+                  <AdSlot slot={site.ads.slots.articleBeforeCta} name="CTA 상단" format="horizontal" size="slim" />
+                </div>
 
                 {primarySource?.url && (
-                  <div className="mt-8 rounded-2xl border border-brand/25 bg-brand-soft/60 p-5">
+                  <div className="mt-6 rounded-2xl border border-brand/25 bg-brand-soft/60 p-5">
                     <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-brand">공식 안내 바로가기</p>
                     <p className="mt-1 text-[14px] font-bold text-ink">{primarySource.label}</p>
                     <a
@@ -319,11 +328,16 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
             <AdSlot slot={site.ads.slots.sidebar} name="사이드바" format="rectangle" size="card" />
             <PopularBox limit={5} compact />
             <CategoryBox />
+            <AdSlot slot={site.ads.slots.sidebarBottom} name="사이드바 하단" format="rectangle" size="card" />
           </div>
         </aside>
       </div>
 
-      <section aria-labelledby="related-heading" className="shell mt-14 border-t border-line pt-7">
+      <div className="shell mt-10">
+        <AdSlot slot={site.ads.slots.articleRelatedTop} name="관련 글 상단" format="horizontal" size="slim" />
+      </div>
+
+      <section aria-labelledby="related-heading" className="shell mt-8 border-t border-line pt-7">
         <div className="flex items-baseline justify-between">
           <h2 id="related-heading" className="text-[19px] font-extrabold tracking-[-0.03em] text-ink">
             함께 읽으면 좋은 글

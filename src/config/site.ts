@@ -34,11 +34,15 @@ export const site = {
      */
     slots: {
       articleTop: "4643825038",
-      articleMiddle: "4643825038",
+      articleMiddle: "5805310579",
+      articleMiddlePool: ["5805310579", "7877647982", "4643825038"],
+      articleBeforeCta: "5805310579",
       articleBottom: "2827793442",
-      articleAfterFaq: "4643825038",
-      homeFeed: "4643825038",
-      sidebar: "4643825038",
+      articleAfterFaq: "7877647982",
+      articleRelatedTop: "4643825038",
+      homeFeed: "5805310579",
+      sidebar: "5805310579",
+      sidebarBottom: "7877647982",
     },
     /** 지면 라벨 문구 */
     label: "광고",
