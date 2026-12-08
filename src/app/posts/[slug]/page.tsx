@@ -166,11 +166,31 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
         </div>
 
         <div className="mt-5 max-w-[760px]">
-          <AdSlot slot={site.ads.slots.articleTop} name="본문 상단" format="horizontal" size="slim" />
+          <AdSlot slot={site.ads.slots.articleTop} name="본문 상단" format="rectangle" size="card" />
         </div>
 
         <div className="max-w-[760px] lg:max-w-[720px]">
           <KeySummary summary={post.summary} keyNumbers={post.keyNumbers} />
+          {(() => {
+            const primarySource = post.sources.find((s) => s.url);
+            if (!primarySource?.url) return null;
+            return (
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-brand/25 bg-brand-soft/60 px-4 py-3.5">
+                <div className="min-w-0">
+                  <p className="text-[10.5px] font-bold uppercase tracking-[0.12em] text-brand">공식 안내 바로가기</p>
+                  <p className="mt-0.5 truncate text-[13px] font-bold text-ink">{primarySource.label}</p>
+                </div>
+                <a
+                  href={primarySource.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="shrink-0 rounded-lg bg-brand px-4 py-2 text-[12.5px] font-bold text-white transition hover:opacity-90"
+                >
+                  대상·신청 확인하기 →
+                </a>
+              </div>
+            );
+          })()}
         </div>
 
         <div className="mt-5 max-w-[760px] lg:hidden">
