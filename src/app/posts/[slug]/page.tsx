@@ -166,7 +166,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
         </div>
 
         <div className="mt-5 max-w-[760px]">
-          <AdSlot slot={site.ads.slots.articleTop} name="본문 상단" format="auto" minHeight={100} />
+          <AdSlot slot={site.ads.slots.articleTop} name="본문 상단" format="horizontal" size="slim" />
         </div>
 
         <div className="max-w-[760px] lg:max-w-[720px]">
@@ -196,8 +196,8 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
                 {chunks.map((chunk, index) => (
                   <div key={index}>
                     {adBeforeIndices.has(index) && (
-                      <div className="my-8">
-                        <AdSlot slot={site.ads.slots.articleMiddle} name={`본문 중간 ${index}`} format="auto" minHeight={250} />
+                      <div className="my-7">
+                        <AdSlot slot={site.ads.slots.articleMiddle} name={`본문 중간 ${index}`} format="rectangle" size="card" />
                       </div>
                     )}
                     <div className="article-body" dangerouslySetInnerHTML={{ __html: chunk }} />
@@ -223,7 +223,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
           })()}
 
           <div className="mt-8">
-            <AdSlot slot={site.ads.slots.articleBottom} name="본문 하단 (멀티플렉스)" format="autorelaxed" minHeight={280} />
+            <AdSlot slot={site.ads.slots.articleBottom} name="본문 하단 (멀티플렉스)" format="autorelaxed" size="full" />
           </div>
 
           {post.tags.length > 0 && (
@@ -281,7 +281,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
           <Faq items={post.faq} />
 
           <div className="mt-8">
-            <AdSlot slot={site.ads.slots.articleAfterFaq} name="FAQ 하단" format="auto" minHeight={250} />
+            <AdSlot slot={site.ads.slots.articleAfterFaq} name="FAQ 하단" format="rectangle" size="card" />
           </div>
 
           <nav aria-label="이전·다음 글" className="mt-10 grid gap-px overflow-hidden rounded-xl border border-line sm:grid-cols-2">
@@ -316,7 +316,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
             <div className="rounded-2xl border border-line p-4">
               <Toc items={post.toc} />
             </div>
-            <AdSlot slot={site.ads.slots.sidebar} name="사이드바" format="auto" minHeight={250} />
+            <AdSlot slot={site.ads.slots.sidebar} name="사이드바" format="rectangle" size="card" />
             <PopularBox limit={5} compact />
             <CategoryBox />
           </div>

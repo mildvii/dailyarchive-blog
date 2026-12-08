@@ -4,7 +4,7 @@ import { Logo } from "@/components/Logo";
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-paper">
+    <header className="relative z-40 border-b border-line bg-paper">
       <div className="shell flex h-14 items-center justify-between gap-4 sm:h-16">
         <Logo />
 

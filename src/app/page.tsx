@@ -39,7 +39,7 @@ export default function HomePage() {
                 <PostCard key={post.slug} post={post} />
               ))}
               <div className="sm:col-span-2">
-                <AdSlot slot={site.ads.slots.homeFeed} name="홈 피드" format="auto" minHeight={120} />
+                <AdSlot slot={site.ads.slots.homeFeed} name="홈 피드" format="horizontal" size="slim" />
               </div>
               {feedRest.map((post) => (
                 <PostCard key={post.slug} post={post} />
