@@ -59,7 +59,7 @@ export function AdSlot({ slot, name, format = "auto", minHeight = 250, className
         data-ad-client={site.adsensePublisherId}
         data-ad-slot={slot}
         data-ad-format={format}
-        data-full-width-responsive="true"
+        {...(format !== "autorelaxed" ? { "data-full-width-responsive": "true" } : {})}
       />
     </aside>
   );

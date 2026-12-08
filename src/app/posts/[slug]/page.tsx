@@ -170,7 +170,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
         </div>
 
         <div className="mt-6 max-w-[760px]">
-          <AdSlot slot={site.ads.slots.articleTop} name="본문 상단" format="horizontal" minHeight={120} />
+          <AdSlot slot={site.ads.slots.articleTop} name="본문 상단" format="auto" minHeight={100} />
         </div>
 
         <div className="mt-5 max-w-[760px] lg:hidden">
@@ -183,17 +183,15 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
           <div className="article-body" dangerouslySetInnerHTML={{ __html: post.htmlParts[0] }} />
           {post.htmlParts.slice(1).map((part, index) => (
             <div key={index}>
-              {index === 0 && (
-                <div className="my-8">
-                  <AdSlot slot={site.ads.slots.articleMiddle} name="본문 중간" format="rectangle" minHeight={250} />
-                </div>
-              )}
+              <div className="my-8">
+                <AdSlot slot={site.ads.slots.articleMiddle} name="본문 중간" format="auto" minHeight={250} />
+              </div>
               <div className="article-body" dangerouslySetInnerHTML={{ __html: part }} />
             </div>
           ))}
 
           <div className="mt-8">
-            <AdSlot slot={site.ads.slots.articleBottom} name="본문 하단" format="auto" minHeight={250} />
+            <AdSlot slot={site.ads.slots.articleBottom} name="본문 하단 (멀티플렉스)" format="autorelaxed" minHeight={280} />
           </div>
 
           {post.tags.length > 0 && (
@@ -250,6 +248,10 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
 
           <Faq items={post.faq} />
 
+          <div className="mt-8">
+            <AdSlot slot={site.ads.slots.articleAfterFaq} name="FAQ 하단" format="auto" minHeight={250} />
+          </div>
+
           <nav aria-label="이전·다음 글" className="mt-10 grid gap-px overflow-hidden rounded-xl border border-line sm:grid-cols-2">
             {post.prev ? (
               <Link href={`/posts/${post.prev.slug}`} className="group bg-paper p-4 hover:bg-surface">
@@ -282,6 +284,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
             <div className="rounded-2xl border border-line p-4">
               <Toc items={post.toc} />
             </div>
+            <AdSlot slot={site.ads.slots.sidebar} name="사이드바" format="auto" minHeight={250} />
             <PopularBox limit={5} compact />
             <CategoryBox />
           </div>

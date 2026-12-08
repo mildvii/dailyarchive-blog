@@ -33,10 +33,12 @@ export const site = {
      * 비워 두면 광고 단위를 그리지 않고, 계정의 자동 광고만 동작합니다.
      */
     slots: {
-      articleTop: "",
-      articleMiddle: "",
-      articleBottom: "",
-      homeFeed: "",
+      articleTop: "4643825038",
+      articleMiddle: "4643825038",
+      articleBottom: "2827793442",
+      articleAfterFaq: "4643825038",
+      homeFeed: "4643825038",
+      sidebar: "4643825038",
     },
     /** 지면 라벨 문구 */
     label: "광고",
