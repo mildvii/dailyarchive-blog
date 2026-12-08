@@ -165,12 +165,12 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
           </div>
         </div>
 
-        <div className="max-w-[760px] lg:max-w-[720px]">
-          <KeySummary summary={post.summary} keyNumbers={post.keyNumbers} />
+        <div className="mt-5 max-w-[760px]">
+          <AdSlot slot={site.ads.slots.articleTop} name="본문 상단" format="auto" minHeight={100} />
         </div>
 
-        <div className="mt-6 max-w-[760px]">
-          <AdSlot slot={site.ads.slots.articleTop} name="본문 상단" format="auto" minHeight={100} />
+        <div className="max-w-[760px] lg:max-w-[720px]">
+          <KeySummary summary={post.summary} keyNumbers={post.keyNumbers} />
         </div>
 
         <div className="mt-5 max-w-[760px] lg:hidden">
@@ -180,15 +180,47 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
 
       <div className="shell mt-6 grid gap-10 lg:grid-cols-[minmax(0,720px)_300px] lg:gap-14">
         <div className="min-w-0">
-          <div className="article-body" dangerouslySetInnerHTML={{ __html: post.htmlParts[0] }} />
-          {post.htmlParts.slice(1).map((part, index) => (
-            <div key={index}>
-              <div className="my-8">
-                <AdSlot slot={site.ads.slots.articleMiddle} name="본문 중간" format="auto" minHeight={250} />
-              </div>
-              <div className="article-body" dangerouslySetInnerHTML={{ __html: part }} />
-            </div>
-          ))}
+          {(() => {
+            const merged = post.htmlParts.join("");
+            const chunks = merged.split(/(?=<h2[\s>])/i).filter(Boolean);
+            const primarySource = post.sources.find((s) => s.url);
+            // 첫 H2 앞에는 이미 상단 광고가 있으므로, 2번째·3번째·4번째 H2 앞에 중간 광고 삽입 (최대 3개)
+            const adBeforeIndices = new Set<number>();
+            if (chunks.length >= 3) adBeforeIndices.add(2);
+            if (chunks.length >= 4) adBeforeIndices.add(3);
+            if (chunks.length >= 6) adBeforeIndices.add(5);
+            if (adBeforeIndices.size === 0 && chunks.length >= 2) adBeforeIndices.add(1);
+
+            return (
+              <>
+                {chunks.map((chunk, index) => (
+                  <div key={index}>
+                    {adBeforeIndices.has(index) && (
+                      <div className="my-8">
+                        <AdSlot slot={site.ads.slots.articleMiddle} name={`본문 중간 ${index}`} format="auto" minHeight={250} />
+                      </div>
+                    )}
+                    <div className="article-body" dangerouslySetInnerHTML={{ __html: chunk }} />
+                  </div>
+                ))}
+
+                {primarySource?.url && (
+                  <div className="mt-8 rounded-2xl border border-brand/25 bg-brand-soft/60 p-5">
+                    <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-brand">공식 안내 바로가기</p>
+                    <p className="mt-1 text-[14px] font-bold text-ink">{primarySource.label}</p>
+                    <a
+                      href={primarySource.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-brand px-4 py-2.5 text-[13px] font-bold text-white transition hover:opacity-90"
+                    >
+                      대상·신청 방법 확인하기 →
+                    </a>
+                  </div>
+                )}
+              </>
+            );
+          })()}
 
           <div className="mt-8">
             <AdSlot slot={site.ads.slots.articleBottom} name="본문 하단 (멀티플렉스)" format="autorelaxed" minHeight={280} />
