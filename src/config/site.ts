@@ -14,6 +14,8 @@ export const site = {
     "지원금·정책, 세금·연말정산, 금융·재테크, 생활·절약. 매달 달라지는 제도와 숫자를 표와 체크리스트로 정리해, 오늘 바로 쓸 수 있는 판단 기준을 전합니다.",
   /** 운영 도메인 */
   url: "https://info.dailyarchive.co.kr",
+  /** GA4 측정 ID — 데일리아카이브 공통 속성 */
+  gaMeasurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-5TZCW4WPWS",
   locale: "ko_KR",
   lang: "ko",
   contactEmail: "meta_note@naver.com",
