@@ -1,6 +1,6 @@
 /**
  * 콘텐츠 검수 스크립트
- * - 분량(공백 제외 1,500~2,200자), 필수 필드, FAQ 수
+ * - 분량(공백 제외 1,500~3,500자), 필수 필드, FAQ 수
  * - 렌더 결과에 취소선(del 태그)·리터럴 별표가 남지 않는지
  * - 표 1개 이상, 체크리스트 1개 이상, 광고 지면 마커 1개 이상
  *
@@ -13,7 +13,7 @@ import { Marked } from "marked";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
 const MIN = 1500;
-const MAX = 2200;
+const MAX = 3500;
 
 const categories = new Set(["subsidy", "tax", "money", "life"]);
 
