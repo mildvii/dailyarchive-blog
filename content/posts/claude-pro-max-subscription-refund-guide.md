@@ -31,7 +31,7 @@ faq:
   a: 애플 앱스토어를 통해 결제한 경우 클로드 고객센터가 아니라 애플 공식 환불 신청 사이트에 접속하여 직접 환불을 접수해야 합니다.
 sources:
 - label: 클로드 공식 홈페이지
-  url: https://claazde.ai/
+  url: https://claude.ai/
 - label: 클로드 공식 환불 안내
   url: https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan
 - label: 애플 환불 신청 사이트
