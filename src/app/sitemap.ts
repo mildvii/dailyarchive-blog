@@ -4,7 +4,7 @@ import { getAllPosts } from "@/lib/posts";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
-  const staticPages = ["", "/about", "/privacy", "/terms", "/contact", "/tags", "/search"];
+  const staticPages = ["", "/about", "/privacy", "/terms", "/contact", "/tags", "/search", "/tools", "/tools/parental-leave", "/tools/jeonse-loan-deduction", "/tools/catastrophic-medical"];
 
   return [
     ...staticPages.map((path) => ({

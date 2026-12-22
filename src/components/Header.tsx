@@ -19,6 +19,12 @@ export function Header() {
             </Link>
           ))}
           <Link
+            href="/tools"
+            className="rounded-full px-3.5 py-2 text-[13.5px] font-semibold text-ink-soft transition-colors hover:bg-surface hover:text-brand"
+          >
+            도구
+          </Link>
+          <Link
             href="/about"
             className="rounded-full px-3.5 py-2 text-[13.5px] font-semibold text-ink-soft transition-colors hover:bg-surface hover:text-brand"
           >
@@ -64,6 +70,12 @@ export function Header() {
               {cat.name}
             </Link>
           ))}
+          <Link
+            href="/tools"
+            className="shrink-0 rounded-full border border-line px-2.5 py-1.5 text-[11.5px] font-semibold tracking-[-0.02em] text-ink-soft"
+          >
+            도구
+          </Link>
         </nav>
       </div>
     </header>
@@ -100,6 +112,11 @@ export function Footer() {
               <li>
                 <Link href="/about" className="text-[13px] text-ink-soft hover:text-brand">
                   소개·편집 원칙
+                </Link>
+              </li>
+              <li>
+                <Link href="/tools" className="text-[13px] text-ink-soft hover:text-brand">
+                  생활 계산 도구
                 </Link>
               </li>
               <li>
