@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0f2a4a"/>
+<rect x="60" y="60" width="1080" height="510" rx="28" fill="#ffffff"/>
+<text x="100" y="170" font-family="sans-serif" font-size="54" font-weight="700" fill="#0f2a4a">연말정산 간소화서비스</text>
+<text x="100" y="240" font-family="sans-serif" font-size="40" fill="#2456a6">2027년 1월 15일 개통 예정</text>
+<text x="100" y="360" font-family="sans-serif" font-size="34" fill="#222222">공제자료 46종 · 동의 기한 1월 19일</text>
+<text x="100" y="440" font-family="sans-serif" font-size="34" fill="#c0392b">빠진 자료는 영수증 직접 챙기기</text>
+<text x="100" y="520" font-family="sans-serif" font-size="24" fill="#666666">데일리살림 · 국세청 공식 안내 기준</text>
+</svg>
