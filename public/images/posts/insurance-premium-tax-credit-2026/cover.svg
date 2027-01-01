@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f2a4a"/>
+  <rect x="60" y="60" width="1080" height="555" rx="28" fill="#ffffff"/>
+  <text x="600" y="145" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f2a4a">2026년 귀속 보장성보험료 세액공제</text>
+  <text x="600" y="200" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#475569">일반 연 100만원 한도 · 12% · 최대 12만원</text>
+  <rect x="130" y="250" width="430" height="220" rx="20" fill="#e8f0fe"/>
+  <rect x="640" y="250" width="430" height="220" rx="20" fill="#e6f4ea"/>
+  <text x="345" y="320" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#0f2a4a">일반 보장성보험</text>
+  <text x="345" y="385" text-anchor="middle" font-family="sans-serif" font-size="52" font-weight="800" fill="#1a56db">최대 12만원</text>
+  <text x="345" y="435" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#334155">연 100만원 × 12%</text>
+  <text x="855" y="320" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#0f2a4a">장애인전용 보장성보험</text>
+  <text x="855" y="385" text-anchor="middle" font-family="sans-serif" font-size="52" font-weight="800" fill="#137333">최대 15만원</text>
+  <text x="855" y="435" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#334155">별도 연 100만원 × 15%</text>
+  <text x="600" y="545" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#475569">피보험자가 기본공제대상자인지 확인하세요 · 국세청 안내 기준</text>
+</svg>

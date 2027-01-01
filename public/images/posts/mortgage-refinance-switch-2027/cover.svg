@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="주택담보대출 갈아타기 핵심 숫자">
+  <rect width="1200" height="675" fill="#123524"/>
+  <rect x="56" y="48" width="1088" height="579" rx="36" fill="#f7f3e8"/>
+  <text x="96" y="132" font-family="sans-serif" font-size="34" font-weight="700" fill="#2e7d5b">온라인 원스톱 대환대출</text>
+  <text x="96" y="208" font-family="sans-serif" font-size="64" font-weight="800" fill="#123524">주택담보대출 갈아타기</text>
+  <text x="96" y="268" font-family="sans-serif" font-size="30" fill="#44534a">앱에서 비교하고, 상환까지 온라인으로</text>
+  <g font-family="sans-serif">
+    <rect x="96" y="330" width="300" height="190" rx="24" fill="#ffffff" stroke="#d8dfd2" stroke-width="2"/>
+    <text x="126" y="386" font-size="26" fill="#68766c">갈아탈 수 있는 시점</text>
+    <text x="126" y="452" font-size="52" font-weight="800" fill="#123524">실행 후 6개월</text>
+    <rect x="450" y="330" width="300" height="190" rx="24" fill="#ffffff" stroke="#d8dfd2" stroke-width="2"/>
+    <text x="480" y="386" font-size="26" fill="#68766c">대상 대출 금액</text>
+    <text x="480" y="452" font-size="52" font-weight="800" fill="#123524">10억원 이하</text>
+    <rect x="804" y="330" width="300" height="190" rx="24" fill="#2e7d5b"/>
+    <text x="834" y="386" font-size="26" fill="#d9efe2">새 대출 한도</text>
+    <text x="834" y="452" font-size="52" font-weight="800" fill="#ffffff">증액 불가</text>
+  </g>
+  <text x="96" y="582" font-family="sans-serif" font-size="26" fill="#44534a">조회와 비교 영업일 9시부터 20시 · 심사 통상 2일에서 7일</text>
+</svg>
