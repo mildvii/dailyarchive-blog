@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="고속도로 휴게소 2000원 이하 커피 시범 8곳">
+  <rect width="1200" height="675" fill="#fff7ed"/>
+  <rect x="0" y="0" width="1200" height="110" fill="#7c2d12"/>
+  <text x="60" y="52" font-family="sans-serif" font-size="34" font-weight="700" fill="#ffffff">고속도로 휴게소 실속 커피</text>
+  <text x="60" y="90" font-family="sans-serif" font-size="24" fill="#fed7aa">2027년 설 연휴 시범 운영</text>
+  <circle cx="230" cy="330" r="150" fill="#ffffff" stroke="#ea580c" stroke-width="8"/>
+  <text x="230" y="300" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#9a3412">실속 커피</text>
+  <text x="230" y="365" text-anchor="middle" font-family="sans-serif" font-size="54" font-weight="800" fill="#7c2d12">2,000원</text>
+  <text x="230" y="408" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ea580c">이하</text>
+  <rect x="440" y="175" width="300" height="150" rx="24" fill="#ffffff" stroke="#fdba74" stroke-width="3"/>
+  <text x="590" y="225" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#9a3412">현재 아메리카노 평균</text>
+  <text x="590" y="285" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="800" fill="#431407">4,800원</text>
+  <rect x="780" y="175" width="340" height="150" rx="24" fill="#ffffff" stroke="#fdba74" stroke-width="3"/>
+  <text x="950" y="225" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#9a3412">시범 휴게소</text>
+  <text x="950" y="285" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="800" fill="#431407">8곳</text>
+  <rect x="440" y="360" width="680" height="150" rx="24" fill="#431407"/>
+  <text x="780" y="410" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#fed7aa">여주 · 대천 · 군위 · 장유 · 월출산 · 합천호</text>
+  <text x="780" y="460" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">진행 방향을 꼭 확인하세요</text>
+  <text x="60" y="610" font-family="sans-serif" font-size="22" fill="#7c2d12">모든 카페·모든 메뉴가 2,000원은 아닙니다</text>
+  <text x="1140" y="610" text-anchor="end" font-family="sans-serif" font-size="22" fill="#9a3412">데일리살림 자체 제작</text>
+</svg>

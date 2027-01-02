@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="연말정산 환급 시점 안내">
+  <rect width="1200" height="675" fill="#0f2a4a"/>
+  <rect x="60" y="60" width="1080" height="555" rx="28" fill="#ffffff"/>
+  <text x="110" y="150" font-family="sans-serif" font-size="30" fill="#2563eb" font-weight="700">2026년 귀속 연말정산</text>
+  <text x="110" y="225" font-family="sans-serif" font-size="58" fill="#0f2a4a" font-weight="800">환급금, 언제 들어올까?</text>
+  <text x="110" y="285" font-family="sans-serif" font-size="28" fill="#475569">계속 근로자는 2월 급여 정산이 원칙</text>
+  <g font-family="sans-serif">
+    <rect x="110" y="340" width="300" height="170" rx="18" fill="#eff6ff"/>
+    <text x="140" y="395" font-size="24" fill="#2563eb" font-weight="700">간소화 개통</text>
+    <text x="140" y="450" font-size="40" fill="#0f2a4a" font-weight="800">1월 15일</text>
+    <text x="140" y="488" font-size="22" fill="#475569">공제자료 46종</text>
+    <rect x="450" y="340" width="300" height="170" rx="18" fill="#ecfdf5"/>
+    <text x="480" y="395" font-size="24" fill="#059669" font-weight="700">정산 원칙</text>
+    <text x="480" y="450" font-size="40" fill="#0f2a4a" font-weight="800">2월 급여</text>
+    <text x="480" y="488" font-size="22" fill="#475569">회사 방식에 따라 차이</text>
+    <rect x="790" y="340" width="300" height="170" rx="18" fill="#fff7ed"/>
+    <text x="820" y="395" font-size="24" fill="#ea580c" font-weight="700">법정 지급 기한</text>
+    <text x="820" y="450" font-size="40" fill="#0f2a4a" font-weight="800">4월 9일</text>
+    <text x="820" y="488" font-size="22" fill="#475569">2027년 기준</text>
+  </g>
+  <text x="110" y="575" font-family="sans-serif" font-size="22" fill="#64748b">확정 금액은 원천징수영수증의 차감징수세액으로 확인하세요 · 데일리살림 자체 제작</text>
+</svg>

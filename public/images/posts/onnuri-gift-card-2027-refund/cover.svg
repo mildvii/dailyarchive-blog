@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="디지털 온누리상품권 2027년 개편 혜택 인포그래픽">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f5132"/>
+      <stop offset="1" stop-color="#198754"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1060" cy="90" r="170" fill="#ffffff" opacity="0.08"/>
+  <circle cx="90" cy="610" r="140" fill="#ffffff" opacity="0.08"/>
+  <text x="80" y="120" font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="40" font-weight="700" fill="#ffe08a">디지털 온누리상품권 2027년 개편</text>
+  <text x="80" y="215" font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="72" font-weight="800" fill="#ffffff">전통시장 혜택 10%</text>
+  <text x="80" y="300" font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="44" font-weight="700" fill="#ffffff">설 명절에는 최대 15%</text>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="80" y="370" width="320" height="170" rx="24" fill="#ffffff"/>
+    <text x="115" y="435" font-size="30" font-weight="700" fill="#0f5132">구매 할인</text>
+    <text x="115" y="505" font-size="64" font-weight="800" fill="#0f5132">5%</text>
+    <rect x="440" y="370" width="320" height="170" rx="24" fill="#ffffff"/>
+    <text x="475" y="435" font-size="30" font-weight="700" fill="#0f5132">전통시장 환급</text>
+    <text x="475" y="505" font-size="64" font-weight="800" fill="#0f5132">5%</text>
+    <rect x="800" y="370" width="320" height="170" rx="24" fill="#ffe08a"/>
+    <text x="835" y="435" font-size="30" font-weight="700" fill="#5c4300">명절 환급</text>
+    <text x="835" y="505" font-size="64" font-weight="800" fill="#5c4300">10%</text>
+  </g>
+  <text x="80" y="620" font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="26" fill="#d8f3e3">환급은 2027년 1월 1일 이후 구매·충전분부터 · 출처: 중소벤처기업부</text>
+</svg>

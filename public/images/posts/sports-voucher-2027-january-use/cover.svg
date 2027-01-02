@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f766e"/>
+  <circle cx="1020" cy="110" r="190" fill="#14b8a6" opacity="0.55"/>
+  <circle cx="120" cy="590" r="170" fill="#115e59" opacity="0.7"/>
+  <rect x="90" y="90" width="1020" height="495" rx="36" fill="#ffffff"/>
+  <text x="140" y="185" font-family="sans-serif" font-size="34" font-weight="700" fill="#0f766e">2027년 스포츠강좌이용권</text>
+  <text x="140" y="285" font-family="sans-serif" font-size="76" font-weight="800" fill="#111827">1월 사용 시작</text>
+  <text x="140" y="375" font-family="sans-serif" font-size="44" font-weight="700" fill="#374151">월 105,000원 지원</text>
+  <rect x="140" y="430" width="560" height="72" rx="36" fill="#ccfbf1"/>
+  <text x="175" y="478" font-family="sans-serif" font-size="30" font-weight="700" fill="#115e59">연간 최대 1,260,000원</text>
+  <text x="140" y="550" font-family="sans-serif" font-size="27" fill="#6b7280">선정 확인 · 온라인 결제 · 추가모집 확인법</text>
+  <circle cx="920" cy="360" r="105" fill="#f59e0b"/>
+  <path d="M850 360h140M920 255v210M865 285c35 45 35 105 0 150M975 285c-35 45-35 105 0 150" stroke="#ffffff" stroke-width="10" fill="none"/>
+</svg>
